@@ -106,6 +106,8 @@
 
 # print("perimeter of rectangle is :", 2*(value1+value2))
 
+# THIS IS ALL IN THE TUTORIAL OR 1ST CHAPTER OF PYTHON AND THIS IS BASICS.
+
 
 
 
